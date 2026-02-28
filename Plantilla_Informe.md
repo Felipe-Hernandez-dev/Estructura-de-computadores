@@ -1,10 +1,10 @@
 # Informe de Laboratorio: Estructura de Computadores
 
 **Nombre del Estudiante:** Brayan Felipe Tovar Hernandez  
-**Fecha:** 29/02/2026  
+**Fecha:** 28/02/2026  
 **Asignatura:** Estructura de Computadores
  
-**Enlace del repositorio en GitHub:** [agregar enlace Aquí]  
+**Enlace del repositorio en GitHub:** https://github.com/Felipe-Hernandez-dev/Estructura-de-computadores.git
  
 
 ---
